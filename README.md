@@ -1,5 +1,1 @@
-# 🔦 GloomHop
-
-<a href="https://github.io">
-  <img src="https://shields.io" alt="Инфа">
-</a>
+[![ИНФА](https://shields.io)](https://github.io)
